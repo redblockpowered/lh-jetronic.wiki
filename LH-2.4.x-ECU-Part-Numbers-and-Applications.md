@@ -1,88 +1,73 @@
-Last 3 Digits of P/N | Version | Make | Engine Code | Displacement | Turbo? | Cylinder Head Type | Approx. Year Range
---- | --- | --- | --- | --- | --- | --- | ---
-536 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1988
-549 | 2.4.0 | Volvo | B234F | 2316cc | No | DOHC 16 Valve | MY 1988-1992
-552 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1988
-556 | 2.4.1 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1988-1993
-559 | 2.4.0 | Volvo | B204E | 1986cc | No | DOHC 16 Valve | MY 1988-1990
-560 | 2.4.1 | Volvo | B230FT | 2316cc | Yes | SOHC 8 Valve | MY 1991-1993
-561 | 2.4.1 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1988-1993
-562 | 2.4.0 | Volvo | B234F | 2316cc | No | DOHC 16 Valve | MY 1988-1992
-563 | 2.4.1 | Volvo | B230GT | 2316cc | Yes | SOHC 8 Valve | MY 1990-1991
-564 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1989
-565 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1989
-566 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1989
-570 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1989-1993
-571 | 2.4.0 | Volvo | B234F | 2316cc | No | DOHC 16 Valve | MY 1988-1992
-578 | 2.4.1 | Volvo | B204GT | 1986cc | Yes | DOHC 16 Valve | MY 1988-1990
-579 | 2.4.1 | SAAB | B234I | 2290cc | No | DOHC 16 Valve | MY 1990
-580 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1990-1993
-581 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1990
-582 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1990 (EGR)
-583 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1990
-584 | 2.4.0 | SAAB | B202I | 1985cc | No | DOHC 16 Valve | MY 1990-1993
-585 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1990-1991
-586 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1990
-589 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1990
-590 | 2.4.1 | Volvo | B200F | 1986cc | No | SOHC 8 Valve | MY 1990
-594 | 2.4.1 | Volvo | B200F | 1986cc | No | SOHC 8 Valve | MY 1990
-595 | 2.4.1 | Volvo | B230FB | 2316cc | No | SOHC 8 Valve | MY 1988-1993
-596 | 2.4.1 | Volvo | B200FT | 1986cc | Yes | SOHC 8 Valve | MY 1989-1992
-597 | 2.4.1 | Volvo | B204FT | 1986cc | Yes | DOHC 16 Valve | MY 1988-1990
-900 | 2.4.4 | Volvo | B200G | 1986cc | No | SOHC 8 Valve | MY 1992
-901 | 2.4.2 | SAAB | B212I | 2119cc | No | DOHC 16 Valve | MY 1991
-902 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-903 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-904 | 2.4.2 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1990
-905 | 2.4.2 | SAAB | B234I | 2290cc | No | DOHC 16 Valve | MY 1991-1993
-906 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-907 | 2.4.2 | SAAB | B234L | 2290cc | Yes | DOHC 16 Valve | MY 1991-1993
-908 | 2.4.2 | SAAB | B234L | 2290cc | Yes | DOHC 16 Valve | MY 1991-1993
-909 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-910 | 2.4.2 | SAAB | B234L | 2290cc | Yes | DOHC 16 Valve | MY 1992-1993 (TCS)
-911 | 2.4.2 | Volvo | B234G | 2316cc | No | DOHC 16 Valve | MY 1988-1990
-914 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-915 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-926 | 2.4.4 | Volvo | B200G | 1986cc | No | SOHC 8 Valve | MY 1988-1992
-927 | 2.4.1 | Volvo | B200F | 1986cc | No | SOHC 8 Valve | MY 1988-1992
-928 | 2.4.3 | Volvo | B234F | 2316cc | No | DOHC 16 Valve | MY 1988-1990
-929 | 2.4.3 | Volvo |   |   |   |   |  
-930 | 2.4.3 | Volvo |   |   |   |   |  
-931 | 2.4.3 | Volvo |   |   |   |   |  
-932 | 2.4.4 | Volvo | B200FT | 1986cc | Yes | SOHC 8 Valve | MY 1992-1995
-933 | 2.4.4 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1992
-934 | 2.4.4 | Volvo | B200FT | 1986cc | Yes | SOHC 8 Valve | MY 1992-1995
-935 | 2.4.4 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1991-1995
-936 | 2.4.4 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1991-1998
-937 | 2.4.4 | Volvo | B230FT | 2316cc | Yes | SOHC 8 Valve | MY 1990-1995
-938 | 2.4.4 | Volvo | B230GT/GK | 2316cc | Yes | SOHC 8 Valve | MY 1990-1995
-939 | 2.4.4 | Volvo | B230FT | 2316cc | Yes | SOHC 8 Valve | MY 1990-1995
-940 | 2.4.0 | SAAB | B204L | 1985cc | Yes | DOHC 16 Valve | MY 1989-1993
-941 | 2.4.0 | SAAB |   |   | Most likely |   |  
-943 | 2.4.4 | Volvo |   |   |   |   |  
-944 | 2.4.2 | SAAB | B212I | 2119cc | No | DOHC 16 Valve | MY 1992-1993
-945 | 2.4.2 | SAAB |   |   | Unlikely |   |  
-946 | 2.4.4 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1992-1995
-947 | 2.4.0 | SAAB |   |   | Most likely |   |  
-948 | 2.4.0 | SAAB | B202L | 1985cc | Yes | DOHC 16 Valve | MY 1992-1993
-949 | 2.4.4 | Volvo | B200F | 1986cc | No | SOHC 8 Valve | MY 1990-1995
-950 | 2.4.2 | Volvo | B204FT | 1986cc | Yes | DOHC 16 Valve | MY 1992-1995
-951 | 2.4.2 | Volvo | B230F | 2316cc | No | SOHC 8 Valve | MY 1991-1993
-954 | 2.4.4 | Volvo | B230FT | 2316cc | Yes | SOHC 8 Valve | MY 1990-1995
-960 | 2.4.2 | SAAB | B234I | 2290cc | No | DOHC 16 Valve | MY 1991-1993
-961 | 2.4.0 | SAAB |   |   | Most likely |   |  
-962 | 2.4.4 | Volvo | B230FK | 2316cc | Yes | SOHC 8 Valve | MY 1992-1998
-967 | 2.4.4 | Volvo | B230FT | 2316cc | Yes | SOHC 8 Valve | MY 1990-1998
-968 | 2.4.4 | Volvo |   |   |   |   |  
-971 | 2.4.4 | Volvo |   |   |   |   |  
-975 | 2.4.4 | Volvo |   |   |   |   |  
-976 | 2.4.4 | Volvo |   |   |   |   |  
-977 | 2.4.4 | Volvo | B200F | 1986cc | No | SOHC 8 Valve | MY 1992-1998
-978 | 2.4.4 | Volvo |   |   |   |   |  
-979 | 2.4.4 | Volvo | B200FT | 1986cc | Yes | SOHC 8 Valve | MY 1992-1998
-980 | 2.4.4 | Volvo | B200FT | 1986cc | Yes | SOHC 8 Valve | MY 1992-1998
-981 | 2.4.4 | Volvo | B200FT | 1986cc | Yes | SOHC 8 Valve | MY 1992-1998
-982 | 2.4.4 | Volvo |   |   |   |   |  
-983 | 2.4.4 | Volvo |   |   |   |   |  
-984 | 2.4.4 | Volvo | B230FT | 2316cc | Yes | SOHC 8 Valve | MY 1992-1998
-985 | 2.4.4 | Volvo |   |   |   |   |  
+Last Three P/N | Software Version | Car | Engine | Model Year | Market | Notes
+--- | --- | --- | --- | --- | --- | ---
+985 | 2.4.4 | 940 | B230FT4 | 1997 | J | immobilizer
+984 | 2.4.4 | 940 | B230FT | 1997-1998 | EU | immobilizer
+983 | 2.4.4 | 940 | B230FT | 1997-1998 | EU |  
+982 | 2.4.4 | 940/960 | B230GK | 1995-1997 | AEU | immobilizer
+981 | 2.4.4 | 940 | B200FT | 1997 | EU | immobilizer
+981 | 2.4.4 | 940 | B200GT | 1997-1998 | AEU | immobilizer
+980 | 2.4.4 | 940 | B200FT | 1996 | EU | M46/M90, immobilizer
+980 | 2.4.4 | 940 | B200GT | 1996 | AEU | M46/M90, immobilizer
+979 | 2.4.4 | 940 | B200FT | 1996 | EU | AW71, immobilizer
+979 | 2.4.4 | 940 | B200GT | 1996 | AEU | AW71, immobilizer
+977 | 2.4.4 | 940 | B230FK | 1995-1997 | EU | AW71, immobilizer
+975 | 2.4.4 | 940 | B230FT4 | 1996 | J |  
+962 | 2.4.4 | 940 | B230FK | 1995-1996 | EU | M46/M90
+962 | 2.4.4 | 940 | B230FT | 1994-1996 | EU |  
+954 | 2.4.4 | 940 | B230FT | 1993-1995 | USA | EGR
+951 | 2.4.2 | 240 | B230F | 1992 | EU, USA |  
+951 | 2.4.2 | 240 | B230FB | 1992-1993 | EU |  
+950 | 2.4.2 | 960 | B204FT | 1992-1994 | EU |  
+949 | 2.4.4 | 940 | B200F | 1994-1995 | EU |  
+949 | 2.4.4 | 240 | B200F | 1992 | EU |  
+946 | 2.4.4 | 240 | B230F | 1991-1992 | EU, USA | EGR
+946 | 2.4.4 | 240 | B230FB | 1992-1993 | EU | EGR
+943 | 2.4.4 | 940 | B230F | 1995 | EU |  
+939 | 2.4.4 | 940 | B230FT | 1992-1993 | USA | EGR
+938 | 2.4.4 | 940/960 | B230GK | 1992-1995 | AEU | immobilizer
+937 | 2.4.4 | 940 | B230FT | 1992-1993 | USA |  
+936 | 2.4.4 | 940 | B200F | 1991-1993 | EU |  
+936 | 2.4.4 | 240 | B200F | 1991 | EU |  
+935 | 2.4.4 | 940 | B230FX | 1992-1995 | EU, S | with A/C
+935 | 2.4.4 | 740 | B230FB | 1991-1992 | EU |  
+935 | 2.4.4 | 740 | B230FX | 1991-1992 | EU |  
+934 | 2.4.4 | 940 | B230FX | 1992-1995 | EU, S | without A/C
+933 | 2.4.4 | 740 | B230F | 1991-1992 | AUS, CDN, J, USA | EGR
+933 | 2.4.4 | 740 | B230F | 1991-1992 | CA, S | EGR
+932 | 2.4.4 | 940 | B200FT | 1992-1996 | EU |  
+932 | 2.4.4 | 940 | B200GT | 1996 | AEU |  
+930 | 2.4.3 | 940 | B234G | 1992 | AEU |  
+930 | 2.4.3 | 940 | B234G | 1992 | AEU |  
+928 | 2.4.3 | 940 | B234F | 1992 | EU, USA |  
+926 | 2.4.4 | 940 | B200G | 1992-1995 | AEU |  
+911 | 2.4.2 | 940 | B234G | 1991 | AEU |  
+911 | 2.4.2 | 940 | B234G | 1990-1991 | AEU |  
+900 | 2.4.4 | 940 | B230G | 1992-1995 | AEU | immobilizer
+900 | 2.4.4 | 740 | B230G | 1990-1992 | AEU |  
+597 | 2.4.1 | 740 | B204FT | 1990 | EU |  
+595 | 2.4.1 | 740 | B230FB | 1990 | EU |  
+595 | 2.4.1 | 740 | B230FX | 1990 | EU |  
+578 | 2.4.1 | 780 | B204FT | 1990 | EU |  
+571 | 2.4.0 | 940 | B234F | 1991 | EU, USA |  
+571 | 2.4.0 | 740 | B234F | 1989-1990 | EU, USA |  
+563 | 2.4.1 | 940 | B230FT | 1991 | USA |  
+563 | 2.4.1 | 760 | B230FT | 1990-1992 | EU, USA |  
+563 | 2.4.1 | 780 | B230FT | 1990-1991 | EU, USA |  
+563 | 2.4.1 | 760 | B230GT | 1990 | F, I |  
+563 | 2.4.1 | 740 | B230FT | 1990-1992 | EU, USA |  
+563 | 2.4.1 | 740 | B230GT | 1990 | F, I |  
+562 | 2.4.0 | 940 | B234F | 1991 | EU, USA | EGR
+562 | 2.4.0 | 740 | B234F | 1989-1990 | EU, USA | EGR
+561 | 2.4.1 | 740 | B230F | 1989-1990 | AUS, CDN, J, USA |  
+561 | 2.4.1 | 240 | B230F | 1989-1991 | EU, USA |  
+560 | 2.4.1 | 940 | B230FT | 1991 | USA | EGR
+560 | 2.4.1 | 760 | B230FT | 1990-1992 | EU, USA | EGR
+560 | 2.4.1 | 780 | B230FT | 1990-1991 | EU, USA | EGR
+560 | 2.4.1 | 740 | B230FT | 1990-1992 | EU, USA | EGR
+559 | 2.4.0 | 940 | B204E | 1991 | I |  
+559 | 2.4.0 | 740 | B204E | 1989-1990 | EU |  
+556 | 2.4.1 | 740 | B230F | 1989-1990 | AUS, CDN, J, USA | EGR
+556 | 2.4.1 | 740 | B230F | 1989-1990 | CA, S | EGR
+556 | 2.4.1 | 240 | B230F | 1989-1992 | EU, USA | EGR
+
+Source: Bosch e-catalog
