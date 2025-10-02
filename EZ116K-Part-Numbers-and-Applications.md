@@ -60,3 +60,5 @@ P/N (prefix 0227400) | Car | Engine | Model Year | Market | Notes
 214 | 760 | B230FT | 1992 | EU, USA | EGR
 219 | 940 | B230FT | 1994-1998 | EU, USA | EGR, M46/M90
 219 | 940 | B230FK | 1995-1998 | EU | M46/M90
+
+Source: Bosch e-catalog
